@@ -12,6 +12,18 @@ header, footer {
     padding: 25px;
 }
 
+/* WARNA HYPERLINK */
+header a {
+    color: #F5D6A5;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* EFEK SAAT KURSOR DIARAHKAN */
+header a:hover {
+    color: white;
+}
+
 header h1 {
     margin: 5px 0;
 }
@@ -99,4 +111,16 @@ th, td {
     border: 1px solid #D7BFA6;
     text-align: left;
     font-size: 14px;
+}
+
+/* MEMAKSA WARNA LINK NAVIGASI */
+header a,
+header a:visited,
+header a:active {
+    color: #F5D6A5 !important;
+    text-decoration: none !important;
+}
+
+header a:hover {
+    color: white !important;
 }
